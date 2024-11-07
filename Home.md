@@ -1,1 +1,4 @@
-Welcome to the UTAU-Korean-CMPX wiki!
+CMPX 리스트 위키에 오신 것을 환영합니다!
+
+# 목차
+- [동작 원리]()
