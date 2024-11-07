@@ -20,7 +20,5 @@ Korean **C**o**mp**le**x** Reclist 으로, 복합형 리스트라는 뜻을 가�
   - [표기법](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/%ED%91%9C%EA%B8%B0%EB%B2%95)
   - [사용 방법](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 - 리스트 제작
-
   - [녹음 리스트 제작법]()
-
 - [Q&A]()
