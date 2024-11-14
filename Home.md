@@ -21,8 +21,8 @@ Korean **C**o**mp**le**x** Reclist 으로, 복합형 리스트라는 뜻을 가�
   - [사용 방법](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 - 리스트 제작법
   - [녹음 리스트 제작법](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/%EB%85%B9%EC%9D%8C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EC%9E%91%EB%B2%95)
-- [Q&A](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/Q&A)
 - 음원 제작법
   - [녹음시 팁](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/%EB%85%B9%EC%9D%8C%EC%8B%9C-%ED%8C%81)
   - [원음 설정 가이드](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/%EC%9B%90%EC%9D%8C-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
   - [`kocmpx.yaml` 설정](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/kocmpx.yml)
+- [Q&A](https://github.com/2xxbin/UTAU-Korean-CMPX/wiki/Q&A)
