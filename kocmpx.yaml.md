@@ -319,7 +319,7 @@ middleDiphthongVowels:
 
 이중모음을 적는 부분입니다.
 
-만약, `option_vowel`을 녹음하셨다면 `ㅒ: [ye, _Ye, Y, e]` 부분을 `ㅒ: [yae, _Yae, Y, ae]` 로, `ㅙ: [we, _We, W, e]` 부분을 `ㅙ: [wae, _Wae, W, e]` 로 바꿔주세요.
+만약, `option_vowel`을 녹음하셨다면 `ㅒ: [ye, _Ye, Y, e]` 부분을 `ㅒ: [yae, _Yae, Y, ae]` 로, `ㅙ: [we, _We, W, e]` 부분을 `ㅙ: [wae, _Wae, W, ae]` 로 바꿔주세요.
 
 ## lastConsonants
 
