@@ -292,7 +292,13 @@ middleShortVowels:
 
 기본적인 단모음의 표기법을 적는 부분입니다.
 
-만약, `option_vowel`을 녹음하셨다면 `ㅐ: e` 부분을 `ㅐ: ae` 로 바꿔주세요.
+만약, `option_vowel`을 녹음하셨다면 `ㅐ: e` 부분을 `ㅐ: ae` 로 바꿔주시고,<br/>
+`ㅓ` 밑에 아래 내용을 추가해주세요.
+
+```yaml
+ㅚ: oe
+ㅟ: uy
+```
 
 ## middleDiphthongVowels
 
